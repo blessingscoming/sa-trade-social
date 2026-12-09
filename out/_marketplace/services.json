@@ -1,0 +1,1351 @@
+{
+ "sasolarhub.co.za": [
+  {
+   "name": "3kW Solar Starter System",
+   "group": "",
+   "priceBand": "from about R55,000 installed",
+   "path": "/solar-systems/3kw/"
+  },
+  {
+   "name": "5kW Hybrid Solar System",
+   "group": "",
+   "priceBand": "from about R95,000 installed",
+   "path": "/solar-systems/5kw/"
+  },
+  {
+   "name": "8kW Solar System",
+   "group": "",
+   "priceBand": "from about R145,000 installed",
+   "path": "/solar-systems/8kw/"
+  },
+  {
+   "name": "10kW Three-Phase System",
+   "group": "",
+   "priceBand": "from about R210,000 installed",
+   "path": "/solar-systems/10kw/"
+  },
+  {
+   "name": "Inverter and Battery Backup Only",
+   "group": "",
+   "priceBand": "from about R38,000 installed",
+   "path": "/services/lithium-battery-backup/"
+  },
+  {
+   "name": "5kWh Lithium Battery Add-On",
+   "group": "",
+   "priceBand": "about R22,000 to R32,000 supplied and fitted",
+   "path": "/products/lithium-batteries/"
+  },
+  {
+   "name": "Solar Geyser Conversion",
+   "group": "",
+   "priceBand": "about R18,000 to R28,000",
+   "path": "/services/solar-water-heating/"
+  },
+  {
+   "name": "Solar Panel Cleaning and Service",
+   "group": "",
+   "priceBand": "about R850 to R1,600 per visit",
+   "path": "/services/solar-maintenance/"
+  },
+  {
+   "name": "Electrical CoC for Solar",
+   "group": "",
+   "priceBand": "about R1,500 to R3,500",
+   "path": "/services/sseg-registration-coc/"
+  },
+  {
+   "name": "Load Audit and System Sizing",
+   "group": "",
+   "priceBand": "about R950, credited against the install",
+   "path": "/services/energy-audit/"
+  },
+  {
+   "name": "Generator to Inverter Changeover",
+   "group": "",
+   "priceBand": "about R12,000 to R25,000",
+   "path": "/services/hybrid-inverter-installation/"
+  },
+  {
+   "name": "Borehole Pump Solar Conversion",
+   "group": "",
+   "priceBand": "about R28,000 to R65,000",
+   "path": "/services/off-grid-solar/"
+  }
+ ],
+ "sacleaningpros.co.za": [
+  {
+   "name": "Standard House Cleaning",
+   "group": "domestic",
+   "priceBand": "R450 – R1,100 per visit for a typical 3-bedroom home",
+   "slug": "standard-house-cleaning"
+  },
+  {
+   "name": "Deep Cleaning",
+   "group": "domestic",
+   "priceBand": "R1,200 – R3,500 for a typical 3-bedroom home",
+   "slug": "deep-cleaning"
+  },
+  {
+   "name": "Spring Cleaning",
+   "group": "domestic",
+   "priceBand": "R1,800 – R5,500 for a typical 3-bedroom home",
+   "slug": "spring-cleaning"
+  },
+  {
+   "name": "Move-In / Move-Out Cleaning",
+   "group": "domestic",
+   "priceBand": "R1,500 – R3,800 for a typical 3-bedroom home",
+   "slug": "move-in-move-out-cleaning"
+  },
+  {
+   "name": "Airbnb & Short-Let Turnover Cleaning",
+   "group": "domestic",
+   "priceBand": "R350 – R1,300 per turnover, depending on unit size",
+   "slug": "airbnb-turnover-cleaning"
+  },
+  {
+   "name": "Laundry & Ironing",
+   "group": "domestic",
+   "priceBand": "R35 – R90 per kg washed and folded; ironing R50 – R100 per hour",
+   "slug": "laundry-and-ironing"
+  },
+  {
+   "name": "Office Cleaning (Contract)",
+   "group": "commercial",
+   "priceBand": "R8 – R25 per m² per month-equivalent; typical 200 m² office R3,500 – R12,000 per month",
+   "slug": "office-cleaning"
+  },
+  {
+   "name": "Retail Store Cleaning",
+   "group": "commercial",
+   "priceBand": "R10 – R30 per m² per month-equivalent; typical 150 m² shop R3,000 – R9,000 per month",
+   "slug": "retail-store-cleaning"
+  },
+  {
+   "name": "School & Creche Cleaning",
+   "group": "commercial",
+   "priceBand": "R9 – R28 per m² per month-equivalent; typical creche R4,000 – R12,000 per month",
+   "slug": "school-creche-cleaning"
+  },
+  {
+   "name": "Medical Rooms & Clinic Cleaning",
+   "group": "commercial",
+   "priceBand": "R12 – R35 per m² per month-equivalent; typical rooms R4,500 – R15,000 per month",
+   "slug": "medical-rooms-clinic-cleaning"
+  },
+  {
+   "name": "Gym Cleaning",
+   "group": "commercial",
+   "priceBand": "R10 – R28 per m² per month-equivalent; typical 300 m² gym R6,000 – R18,000 per month",
+   "slug": "gym-cleaning"
+  },
+  {
+   "name": "Restaurant & Kitchen Cleaning",
+   "group": "commercial",
+   "priceBand": "R2,500 – R9,000 per deep clean; nightly contract R12 – R35 per m² per month",
+   "slug": "restaurant-kitchen-cleaning"
+  },
+  {
+   "name": "Hotel & Guesthouse Housekeeping",
+   "group": "commercial",
+   "priceBand": "R45 – R150 per room cleaned; outsourced staff from R9,000 per month per attendant",
+   "slug": "hotel-guesthouse-housekeeping"
+  },
+  {
+   "name": "Carpet & Upholstery Cleaning",
+   "group": "specialised",
+   "priceBand": "R12 – R35 per m² for carpet; sofas R350 – R1,200 each; call-out from R650",
+   "slug": "carpet-upholstery-cleaning"
+  },
+  {
+   "name": "Window Cleaning",
+   "group": "specialised",
+   "priceBand": "R35 – R100 per window; R10 – R25 per m² for commercial glass",
+   "slug": "window-cleaning"
+  },
+  {
+   "name": "High-Rise & Rope-Access Window Cleaning",
+   "group": "specialised",
+   "priceBand": "R15 – R60 per m² of glass; typical per-building quotes R8,000 – R120,000",
+   "slug": "high-rise-rope-access-window-cleaning"
+  },
+  {
+   "name": "Pressure & High-Pressure Washing",
+   "group": "specialised",
+   "priceBand": "R15 – R45 per m² (estimate); typical driveway R600 – R3,500",
+   "slug": "pressure-washing"
+  },
+  {
+   "name": "Tile & Grout Cleaning",
+   "group": "specialised",
+   "priceBand": "R25 – R80 per m² (estimate); typical bathroom R450 – R1,800",
+   "slug": "tile-and-grout-cleaning"
+  },
+  {
+   "name": "Mattress Cleaning",
+   "group": "specialised",
+   "priceBand": "R200 – R590 per mattress side, by size",
+   "slug": "mattress-cleaning"
+  },
+  {
+   "name": "Curtain & Blind Cleaning",
+   "group": "specialised",
+   "priceBand": "R150 – R800 per curtain panel or blind, by size and fabric (estimate)",
+   "slug": "curtain-blind-cleaning"
+  },
+  {
+   "name": "Sanitising, Fogging & Disinfection",
+   "group": "specialised",
+   "priceBand": "R2 – R8 per m² (estimate); minimum call-out R800 – R1,500",
+   "slug": "sanitising-fogging-disinfection"
+  },
+  {
+   "name": "Post-Construction & After-Builders Cleaning",
+   "group": "industrial",
+   "priceBand": "R20 – R80 per m² (estimate); typical new 3-bedroom home R3,500 – R12,000",
+   "slug": "post-construction-cleaning"
+  },
+  {
+   "name": "Industrial, Factory & Warehouse Cleaning",
+   "group": "industrial",
+   "priceBand": "R6 – R25 per m² (estimate); typical 1,000 m² floor R8,000 – R28,000",
+   "slug": "industrial-factory-warehouse-cleaning"
+  },
+  {
+   "name": "Kitchen Canopy & Grease Trap Cleaning",
+   "group": "industrial",
+   "priceBand": "R1,500 – R9,000 per service (estimate)",
+   "slug": "kitchen-canopy-grease-trap-cleaning"
+  },
+  {
+   "name": "Gutter & Roof Cleaning",
+   "group": "industrial",
+   "priceBand": "R500 – R2,500 per home for gutters; roof washing R25 – R70 per m² (estimate)",
+   "slug": "gutter-roof-cleaning"
+  },
+  {
+   "name": "Waste Clearance & Hoarder / Estate Clear-Out",
+   "group": "industrial",
+   "priceBand": "R2,500 – R25,000 per job (estimate), by volume and condition",
+   "slug": "waste-clearance-hoarder-cleanout"
+  }
+ ],
+ "sawatersolutions.co.za": [
+  {
+   "name": "Borehole Drilling",
+   "group": "drilling",
+   "priceBand": "R350 – R750 per metre on Gauteng drilling-company guides, with other sources claiming R700 – R1,400",
+   "slug": "borehole-drilling"
+  },
+  {
+   "name": "Borehole Siting Survey",
+   "group": "drilling",
+   "priceBand": "Priced per survey — a fraction of what a dry hole costs",
+   "slug": "borehole-siting-survey"
+  },
+  {
+   "name": "Borehole Yield Testing",
+   "group": "drilling",
+   "priceBand": "Priced per test, with the duration stated up front",
+   "slug": "borehole-yield-testing"
+  },
+  {
+   "name": "Borehole Pump Installation",
+   "group": "pumps",
+   "priceBand": "R1,875 – R7,000 for pumps at retail, with installation quoted separately",
+   "slug": "borehole-pump-installation"
+  },
+  {
+   "name": "Borehole Pump Repair",
+   "group": "pumps",
+   "priceBand": "Surface diagnosis first, then an itemised quote for pulling and repair",
+   "slug": "borehole-pump-repair"
+  },
+  {
+   "name": "Pressure and Booster Pumps",
+   "group": "pumps",
+   "priceBand": "Pump, pressure vessel and installation quoted as separate lines",
+   "slug": "pressure-and-booster-pumps"
+  },
+  {
+   "name": "Water Tank Supply and Installation",
+   "group": "storage",
+   "priceBand": "Tank from about R6,500 for 5,000 L retail; installed line items are quoted at R20,000 – R25,000",
+   "slug": "water-storage-tanks"
+  },
+  {
+   "name": "Tank Stands and Platforms",
+   "group": "storage",
+   "priceBand": "Quoted per stand on height, tank volume and foundation conditions",
+   "slug": "tank-stands-and-platforms"
+  },
+  {
+   "name": "Rainwater Harvesting",
+   "group": "storage",
+   "priceBand": "Quoted on roof area and storage, far below a borehole for most properties",
+   "slug": "rainwater-harvesting"
+  },
+  {
+   "name": "Greywater Systems",
+   "group": "storage",
+   "priceBand": "Quoted per system on the fixtures collected and the irrigation served",
+   "slug": "greywater-systems"
+  },
+  {
+   "name": "Water Quality Testing",
+   "group": "treatment",
+   "priceBand": "Priced per sample set, with the laboratory analysis itemised",
+   "slug": "water-quality-testing"
+  },
+  {
+   "name": "Water Filtration Systems",
+   "group": "treatment",
+   "priceBand": "Quoted per system once the water analysis is in hand",
+   "slug": "water-filtration-systems"
+  },
+  {
+   "name": "UV Disinfection",
+   "group": "treatment",
+   "priceBand": "Unit plus installation, quoted with the required pre-filtration included",
+   "slug": "uv-disinfection"
+  },
+  {
+   "name": "Iron and Manganese Removal",
+   "group": "treatment",
+   "priceBand": "Quoted on the measured concentration and your flow rate",
+   "slug": "iron-and-manganese-removal"
+  },
+  {
+   "name": "Water Softening",
+   "group": "treatment",
+   "priceBand": "Unit plus installation quoted separately, with running salt cost stated",
+   "slug": "water-softening"
+  },
+  {
+   "name": "Reverse Osmosis Drinking Water",
+   "group": "treatment",
+   "priceBand": "Unit plus installation, with membrane and cartridge costs stated",
+   "slug": "reverse-osmosis-drinking-water"
+  },
+  {
+   "name": "Water Reticulation and Plumbing",
+   "group": "reticulation",
+   "priceBand": "Quoted per project on pipe runs, sizes and ground conditions",
+   "slug": "water-reticulation"
+  },
+  {
+   "name": "Municipal Backup and Switchover",
+   "group": "reticulation",
+   "priceBand": "Quoted per installation on tank size, pump and switchover type",
+   "slug": "municipal-backup-switchover"
+  },
+  {
+   "name": "Irrigation Water Supply",
+   "group": "reticulation",
+   "priceBand": "Quoted on zones, flow and the source being used",
+   "slug": "irrigation-water-supply"
+  },
+  {
+   "name": "Water Leak Detection",
+   "group": "reticulation",
+   "priceBand": "Priced as a detection visit, with repair quoted once located",
+   "slug": "water-leak-detection"
+  },
+  {
+   "name": "Borehole Maintenance Contract",
+   "group": "maintenance",
+   "priceBand": "Contract priced per site on visit frequency",
+   "slug": "borehole-maintenance"
+  },
+  {
+   "name": "Tank Cleaning and Disinfection",
+   "group": "maintenance",
+   "priceBand": "Priced per tank on volume and access",
+   "slug": "tank-cleaning-and-disinfection"
+  },
+  {
+   "name": "Farm and Smallholding Water Systems",
+   "group": "commercial",
+   "priceBand": "Quoted per property after a demand assessment",
+   "slug": "farm-and-smallholding-water"
+  },
+  {
+   "name": "Estate and Complex Water Systems",
+   "group": "commercial",
+   "priceBand": "Quoted per scheme after survey, with a maintenance contract priced separately",
+   "slug": "estate-and-complex-water"
+  },
+  {
+   "name": "Solar Borehole Pump Installation",
+   "group": "pumps",
+   "priceBand": "R35,000 – R140,000 installed",
+   "slug": "solar-borehole-pumps"
+  },
+  {
+   "name": "Irrigation Design and Installation",
+   "group": "reticulation",
+   "priceBand": "R18,000 – R95,000 for a typical residential or smallholding system",
+   "slug": "irrigation-system-design-and-installation"
+  },
+  {
+   "name": "Hand Pumps and Windmill Water Pumping",
+   "group": "pumps",
+   "priceBand": "R12,000 – R30,000 hand pump; R45,000 – R120,000 windmill",
+   "slug": "hand-pumps-and-windmills"
+  },
+  {
+   "name": "Water Level Control and Pump Automation",
+   "group": "pumps",
+   "priceBand": "R3,500 – R18,000 per installation",
+   "slug": "water-level-control-and-automation"
+  },
+  {
+   "name": "Borehole Camera Inspection",
+   "group": "maintenance",
+   "priceBand": "R4,500 – R12,000 per borehole",
+   "slug": "borehole-camera-inspection"
+  },
+  {
+   "name": "Water Metering and Usage Monitoring",
+   "group": "commercial",
+   "priceBand": "R2,800 – R9,000 per metered point",
+   "slug": "water-metering-and-usage-monitoring"
+  }
+ ],
+ "saelectricalpros.co.za": [
+  {
+   "name": "Electrical Certificate of Compliance (CoC)",
+   "group": "compliance",
+   "priceBand": "R850 – R1,500 for the inspection on a standard single-phase home",
+   "slug": "electrical-certificate-of-compliance"
+  },
+  {
+   "name": "Three-Phase Certificate of Compliance",
+   "group": "compliance",
+   "priceBand": "R2,000 – R3,500 for the inspection on a small commercial or large residential installation",
+   "slug": "three-phase-coc"
+  },
+  {
+   "name": "Electric Fence Certificate of Compliance",
+   "group": "compliance",
+   "priceBand": "Quoted after a look at the fence — length, energiser and warning signage decide it",
+   "slug": "electric-fence-coc"
+  },
+  {
+   "name": "CoC Repairs — Fixing What Failed",
+   "group": "compliance",
+   "priceBand": "Itemised per fault — small items from a few hundred rand, board-level work into the thousands",
+   "slug": "coc-repairs"
+  },
+  {
+   "name": "Pre-Sale Electrical Inspection",
+   "group": "compliance",
+   "priceBand": "Priced as an inspection, and credited against the certificate if you proceed with us",
+   "slug": "pre-sale-electrical-inspection"
+  },
+  {
+   "name": "Distribution Board Upgrade",
+   "group": "residential",
+   "priceBand": "Estimate only — a residential board replacement typically runs into the low thousands of rand",
+   "slug": "db-board-upgrade"
+  },
+  {
+   "name": "House Rewiring",
+   "group": "residential",
+   "priceBand": "Quoted per property after a survey — scope varies too much to band honestly",
+   "slug": "house-rewiring"
+  },
+  {
+   "name": "Fault Finding and Repairs",
+   "group": "residential",
+   "priceBand": "Call-out R500 – R950, then R450 – R850 per hour for the work",
+   "slug": "fault-finding-and-repairs"
+  },
+  {
+   "name": "Plug Points and Lighting Installation",
+   "group": "residential",
+   "priceBand": "Priced per point, with the cable run and board work quoted on top",
+   "slug": "plug-points-and-lighting"
+  },
+  {
+   "name": "Earth Leakage and Surge Protection",
+   "group": "residential",
+   "priceBand": "Estimate only — device plus board work, typically several hundred to low thousands of rand",
+   "slug": "earth-leakage-and-surge-protection"
+  },
+  {
+   "name": "Geyser Electrical Connection and Timers",
+   "group": "residential",
+   "priceBand": "Priced per job — connection, isolator and timer quoted as separate lines",
+   "slug": "geyser-electrical-connection"
+  },
+  {
+   "name": "Stove and Oven Connection",
+   "group": "residential",
+   "priceBand": "Priced per appliance — connection on an existing circuit costs far less than a new one",
+   "slug": "stove-and-oven-connection"
+  },
+  {
+   "name": "Outdoor and Garden Lighting",
+   "group": "residential",
+   "priceBand": "Priced per point plus the cable run — garden runs are the main cost, not the fittings",
+   "slug": "outdoor-and-garden-lighting"
+  },
+  {
+   "name": "Ceiling Fans and Extractor Fans",
+   "group": "residential",
+   "priceBand": "Priced per unit — replacing an existing fitting costs far less than a new point",
+   "slug": "ceiling-fans-and-extractors"
+  },
+  {
+   "name": "Gate Motor and Intercom Electrical",
+   "group": "residential",
+   "priceBand": "Priced per installation — the supply run to the gate is the main variable",
+   "slug": "gate-motor-and-intercom-electrical"
+  },
+  {
+   "name": "Pool and Borehole Electrical",
+   "group": "residential",
+   "priceBand": "Priced per circuit — distance from the board and the existing route decide it",
+   "slug": "pool-and-borehole-electrical"
+  },
+  {
+   "name": "Kitchen and Bathroom Electrical Compliance",
+   "group": "residential",
+   "priceBand": "Priced per room after inspection — position changes are cheap, rewiring is not",
+   "slug": "kitchen-and-bathroom-compliance"
+  },
+  {
+   "name": "Inverter and Battery Installation",
+   "group": "backup-power",
+   "priceBand": "Electrical installation quoted separately from equipment — essential-circuit scope decides it",
+   "slug": "inverter-and-battery-installation"
+  },
+  {
+   "name": "Generator Changeover Switch",
+   "group": "backup-power",
+   "priceBand": "Quoted per installation — manual transfer costs considerably less than automatic",
+   "slug": "generator-changeover-switch"
+  },
+  {
+   "name": "Essential Circuit Wiring",
+   "group": "backup-power",
+   "priceBand": "Priced per board split — the number of circuits moved drives the cost",
+   "slug": "essential-circuit-wiring"
+  },
+  {
+   "name": "Commercial Electrical Maintenance",
+   "group": "commercial",
+   "priceBand": "Contract priced per site after a survey, with reactive call-outs at agreed rates",
+   "slug": "commercial-electrical-maintenance"
+  },
+  {
+   "name": "Shop and Office Fit-Out Electrical",
+   "group": "commercial",
+   "priceBand": "Quoted off the drawings or a measured scope — never per square metre",
+   "slug": "shop-and-office-fitout"
+  },
+  {
+   "name": "Three-Phase Machine Connection",
+   "group": "commercial",
+   "priceBand": "Quoted per machine — starting method and cable run decide the cost",
+   "slug": "three-phase-machine-connection"
+  },
+  {
+   "name": "Distribution Board and Panel Building",
+   "group": "commercial",
+   "priceBand": "Quoted per board from the schedule — ways, protection and enclosure drive it",
+   "slug": "distribution-board-building"
+  },
+  {
+   "name": "Emergency Lighting and Exit Signage",
+   "group": "commercial",
+   "priceBand": "Priced per fitting for installation, per visit for testing cycles",
+   "slug": "emergency-lighting"
+  },
+  {
+   "name": "Load Testing and Thermal Scanning",
+   "group": "commercial",
+   "priceBand": "Priced per survey — number of boards and logging period decide it",
+   "slug": "electrical-load-testing"
+  },
+  {
+   "name": "Emergency Electrician Call-Out",
+   "group": "emergency",
+   "priceBand": "Emergency call-out R600 – R900, with after-hours work at roughly 1.5× – 2× standard rates",
+   "slug": "emergency-electrician"
+  },
+  {
+   "name": "Lightning Protection and Earthing Systems",
+   "group": "commercial",
+   "priceBand": "R18,000 – R60,000 for a typical residential or small commercial system",
+   "slug": "lightning-protection"
+  },
+  {
+   "name": "UPS Installation for Offices and Equipment",
+   "group": "backup-power",
+   "priceBand": "R6,000 – R45,000 installed, depending on load and runtime",
+   "slug": "ups-installation"
+  },
+  {
+   "name": "Data and Network Cabling",
+   "group": "commercial",
+   "priceBand": "R900 – R2,200 per outlet installed and tested",
+   "slug": "data-and-network-cabling"
+  },
+  {
+   "name": "Generator Supply, Servicing and Repairs",
+   "group": "backup-power",
+   "priceBand": "R1,800 – R6,500 per service; supply from R25,000 depending on size",
+   "slug": "generator-supply-and-service"
+  },
+  {
+   "name": "Solar Geyser and Heat Pump Electrical Work",
+   "group": "residential",
+   "priceBand": "R2,500 – R9,000 for the electrical scope",
+   "slug": "solar-geyser-and-heat-pump-electrical"
+  },
+  {
+   "name": "Prepaid Meters and Submetering",
+   "group": "residential",
+   "priceBand": "R3,500 – R12,000 per point, depending on separation required",
+   "slug": "prepaid-meters-and-submetering"
+  },
+  {
+   "name": "Electrical Thermal Imaging Inspection",
+   "group": "commercial",
+   "priceBand": "R3,500 – R12,000 depending on the number of boards",
+   "slug": "thermal-imaging-inspection"
+  }
+ ],
+ "sabuildingsupplies.co.za": [
+  {
+   "name": "Delivered Price Quotes",
+   "group": "service",
+   "priceBand": "Quoted per load, material plus delivery into a named suburb",
+   "slug": "delivered-price-quotes"
+  },
+  {
+   "name": "Material Take-Off",
+   "group": "service",
+   "priceBand": "Priced per take-off on project size, and credited against the order",
+   "slug": "material-take-off"
+  },
+  {
+   "name": "Cement",
+   "group": "materials",
+   "priceBand": "R79.95 – R125.30 per 50 kg bag across published sources, varying by strength class and supplier",
+   "slug": "cement"
+  },
+  {
+   "name": "Bricks and Blocks",
+   "group": "materials",
+   "priceBand": "From about R1.98 per cement stock brick, or about R2,350 per thousand on published wholesale figures",
+   "slug": "bricks-and-blocks"
+  },
+  {
+   "name": "Sand, Stone and Aggregate",
+   "group": "materials",
+   "priceBand": "R180 – R550 per m³ across published sources, with plaster sand listed at about R439.95 and building sand at about R599 per ton",
+   "slug": "sand-and-aggregate"
+  },
+  {
+   "name": "Ready-Mix Concrete",
+   "group": "materials",
+   "priceBand": "Quoted per cubic metre on strength class, with pump hire separate where access requires it",
+   "slug": "readymix-concrete"
+  },
+  {
+   "name": "Paving Bricks and Blocks",
+   "group": "materials",
+   "priceBand": "Published figures include bevel bond pavers at about R3.49 each and cobbles from about R10.39",
+   "slug": "paving-materials"
+  },
+  {
+   "name": "Steel and Reinforcing",
+   "group": "materials",
+   "priceBand": "Quoted per tonne or per bar against the bending schedule",
+   "slug": "steel-and-reinforcing"
+  },
+  {
+   "name": "Roofing Materials",
+   "group": "materials",
+   "priceBand": "Quoted per square metre of roof area by covering type",
+   "slug": "roofing-materials"
+  },
+  {
+   "name": "Timber and Roof Trusses",
+   "group": "materials",
+   "priceBand": "Quoted per metre or per truss against the specification",
+   "slug": "timber-and-trusses"
+  },
+  {
+   "name": "Plaster and Screed Materials",
+   "group": "materials",
+   "priceBand": "Quoted per m² of plaster or screed, or per material",
+   "slug": "plaster-and-screed-materials"
+  },
+  {
+   "name": "Damp Proofing and Waterproofing",
+   "group": "materials",
+   "priceBand": "Quoted per roll, per m² or per litre by product",
+   "slug": "waterproofing-materials"
+  },
+  {
+   "name": "Insulation",
+   "group": "materials",
+   "priceBand": "Quoted per square metre of ceiling area by product and thickness",
+   "slug": "insulation"
+  },
+  {
+   "name": "Tiles and Adhesives",
+   "group": "materials",
+   "priceBand": "Quoted per square metre by tile, with adhesive and grout quantified",
+   "slug": "tiles-and-adhesives"
+  },
+  {
+   "name": "Paint and Coatings",
+   "group": "materials",
+   "priceBand": "Quoted per litre with coverage calculated per square metre",
+   "slug": "paint-and-coatings"
+  },
+  {
+   "name": "Hardware and Fixings",
+   "group": "materials",
+   "priceBand": "Quoted per box or per unit",
+   "slug": "hardware-and-fixings"
+  },
+  {
+   "name": "Plumbing Materials",
+   "group": "materials",
+   "priceBand": "Quoted per item or per schedule",
+   "slug": "plumbing-materials"
+  },
+  {
+   "name": "Electrical Materials",
+   "group": "materials",
+   "priceBand": "Quoted per metre, per roll or per item",
+   "slug": "electrical-materials"
+  },
+  {
+   "name": "Delivery, Access and Offloading",
+   "group": "service",
+   "priceBand": "Priced per delivery on distance, load size and vehicle type",
+   "slug": "delivery-and-access"
+  },
+  {
+   "name": "Contractor and Bulk Accounts",
+   "group": "service",
+   "priceBand": "Volume pricing by committed quantity, stated in the account terms",
+   "slug": "contractor-accounts"
+  },
+  {
+   "name": "Tool and Plant Hire",
+   "group": "service",
+   "priceBand": "R250 – R1,200 per day for small plant; R3,500 – R9,000 per day with operator",
+   "slug": "tool-and-plant-hire"
+  },
+  {
+   "name": "Scaffolding Hire and Erection",
+   "group": "service",
+   "priceBand": "R45 – R150 per square metre per month, plus erection",
+   "slug": "scaffolding-hire"
+  },
+  {
+   "name": "Skips and Rubble Removal",
+   "group": "service",
+   "priceBand": "R1,400 – R4,200 per skip load",
+   "slug": "skips-and-rubble-removal"
+  },
+  {
+   "name": "Precast Concrete, Lintels and Slabs",
+   "group": "materials",
+   "priceBand": "Lintels R90 – R400 each; rib-and-block slab R420 – R780 per square metre",
+   "slug": "precast-concrete-and-lintels"
+  },
+  {
+   "name": "Drainage and Stormwater Materials",
+   "group": "materials",
+   "priceBand": "R95 – R850 per metre depending on diameter and class",
+   "slug": "drainage-and-stormwater-materials"
+  },
+  {
+   "name": "Retaining Wall Blocks, Geogrid and Geotextiles",
+   "group": "materials",
+   "priceBand": "Blocks R95 – R260 per square metre of face; geogrid R45 – R120 per square metre",
+   "slug": "retaining-wall-blocks-and-geotextiles"
+  }
+ ],
+ "saconstructionservices.co.za": [
+  {
+   "name": "Building Quote Comparison Review",
+   "group": "advisory",
+   "priceBand": "Priced as a fixed review fee, well below the difference it typically exposes",
+   "slug": "quote-comparison-review"
+  },
+  {
+   "name": "Bill of Quantities",
+   "group": "advisory",
+   "priceBand": "Priced per project on scope and drawing quality",
+   "slug": "bill-of-quantities"
+  },
+  {
+   "name": "Payment Schedules and Retention",
+   "group": "advisory",
+   "priceBand": "Included in project management, or priced as a standalone advisory piece",
+   "slug": "payment-schedules-and-retention"
+  },
+  {
+   "name": "New House Construction",
+   "group": "builds",
+   "priceBand": "R13,330 – R15,000 per m² for Gauteng, with entry-level builds from about R6,500 per m²",
+   "slug": "new-house-construction"
+  },
+  {
+   "name": "House Extensions",
+   "group": "builds",
+   "priceBand": "From about R9,950 per m² on one published Pretoria figure, with a single room addition quoted from about R95,000",
+   "slug": "house-extensions"
+  },
+  {
+   "name": "Granny Flat and Garden Cottage",
+   "group": "builds",
+   "priceBand": "Quoted per project — a small detached unit carries its own foundations, roof and services",
+   "slug": "granny-flat-and-cottage"
+  },
+  {
+   "name": "Second Storey Addition",
+   "group": "builds",
+   "priceBand": "Quoted per project after structural investigation",
+   "slug": "second-storey-addition"
+  },
+  {
+   "name": "Full House Renovation",
+   "group": "renovations",
+   "priceBand": "Quoted per project — renovation rates vary far more than new-build rates",
+   "slug": "full-house-renovation"
+  },
+  {
+   "name": "Kitchen Renovation",
+   "group": "renovations",
+   "priceBand": "R600,000 – R750,000 for a 22 m² mid-finish rebuild on one published 2026 figure",
+   "slug": "kitchen-renovation"
+  },
+  {
+   "name": "Bathroom Renovation",
+   "group": "renovations",
+   "priceBand": "Quoted per bathroom on size, layout changes and finish level",
+   "slug": "bathroom-renovation"
+  },
+  {
+   "name": "Open Plan Conversion",
+   "group": "renovations",
+   "priceBand": "Quoted per opening on span, load and what the wall carries",
+   "slug": "open-plan-conversion"
+  },
+  {
+   "name": "Foundations and Underpinning",
+   "group": "structural",
+   "priceBand": "Quoted per project after geotechnical and structural assessment",
+   "slug": "foundations-and-underpinning"
+  },
+  {
+   "name": "Structural Crack Repair",
+   "group": "structural",
+   "priceBand": "Quoted after assessment — cosmetic filling and structural stitching are different jobs",
+   "slug": "structural-crack-repair"
+  },
+  {
+   "name": "Roof Replacement",
+   "group": "structural",
+   "priceBand": "Quoted per project on roof area, pitch, covering and timber condition",
+   "slug": "roof-replacement"
+  },
+  {
+   "name": "Roof Repairs and Leaks",
+   "group": "structural",
+   "priceBand": "Priced per repair after the entry point is traced",
+   "slug": "roof-repairs"
+  },
+  {
+   "name": "Boundary Walls and Gates",
+   "group": "structural",
+   "priceBand": "Quoted per linear metre on height, finish and ground conditions",
+   "slug": "boundary-walls"
+  },
+  {
+   "name": "Plastering and Screeding",
+   "group": "finishes",
+   "priceBand": "Quoted per square metre on condition and finish required",
+   "slug": "plastering-and-screeding"
+  },
+  {
+   "name": "Tiling",
+   "group": "finishes",
+   "priceBand": "Quoted per square metre on tile size, substrate and layout",
+   "slug": "tiling"
+  },
+  {
+   "name": "Painting, Interior and Exterior",
+   "group": "finishes",
+   "priceBand": "Quoted per square metre, with preparation itemised separately",
+   "slug": "painting-interior-exterior"
+  },
+  {
+   "name": "Ceilings and Partitions",
+   "group": "finishes",
+   "priceBand": "Quoted per square metre on type and height",
+   "slug": "ceilings-and-partitions"
+  },
+  {
+   "name": "Paving and Driveways",
+   "group": "finishes",
+   "priceBand": "Quoted per square metre on base depth, block type and area",
+   "slug": "paving-and-driveways"
+  },
+  {
+   "name": "Plan Drawings and Municipal Approval",
+   "group": "advisory",
+   "priceBand": "Drawing and submission quoted per project, municipal fees separate",
+   "slug": "plan-drawings-and-approval"
+  },
+  {
+   "name": "NHBRC and Building Compliance Support",
+   "group": "advisory",
+   "priceBand": "Advisory priced per project, with authority fees paid separately",
+   "slug": "nhbrc-and-compliance"
+  },
+  {
+   "name": "Building Project Management",
+   "group": "advisory",
+   "priceBand": "Priced as a percentage of project value or a fixed monthly fee",
+   "slug": "project-management"
+  },
+  {
+   "name": "Snag Lists and Handover",
+   "group": "advisory",
+   "priceBand": "Priced per inspection on property size",
+   "slug": "snag-lists-and-handover"
+  },
+  {
+   "name": "Commercial and Tenant Fit-Out",
+   "group": "commercial",
+   "priceBand": "Quoted from a measured scope, never per square metre",
+   "slug": "commercial-tenant-fitout"
+  },
+  {
+   "name": "Industrial and Warehouse Building",
+   "group": "commercial",
+   "priceBand": "Quoted per project after a loading and use assessment",
+   "slug": "industrial-and-warehouse"
+  },
+  {
+   "name": "Waterproofing and Damp Proofing",
+   "group": "structural",
+   "priceBand": "R180 – R650 per square metre; investigations from R2,500",
+   "slug": "waterproofing-and-damp-proofing"
+  },
+  {
+   "name": "Carports and Shade Ports",
+   "group": "builds",
+   "priceBand": "R10,000 – R60,000 per structure",
+   "slug": "carports-and-shade-ports"
+  },
+  {
+   "name": "Steel Structures, Fabrication and Welding",
+   "group": "structural",
+   "priceBand": "R28,000 – R48,000 per tonne supplied and erected",
+   "slug": "steel-structures-and-welding"
+  },
+  {
+   "name": "Demolition, Site Clearing and Rubble Removal",
+   "group": "builds",
+   "priceBand": "R180 – R600 per square metre; rubble from R1,800 per load",
+   "slug": "demolition-and-site-clearing"
+  },
+  {
+   "name": "Excavation, Earthworks and Platforms",
+   "group": "structural",
+   "priceBand": "R120 – R450 per cubic metre",
+   "slug": "excavation-and-earthworks"
+  },
+  {
+   "name": "Retaining Walls and Terracing",
+   "group": "structural",
+   "priceBand": "R1,400 – R4,500 per square metre of wall face",
+   "slug": "retaining-walls-and-terracing"
+  },
+  {
+   "name": "Solar Mounting and Roof Structures",
+   "group": "structural",
+   "priceBand": "R450 – R1,400 per panel position; ground mounts from R25,000",
+   "slug": "solar-mounting-and-roof-structures"
+  }
+ ],
+ "saaluminiumglass.co.za": [
+  {
+   "name": "What an Aluminium Window Actually Costs",
+   "group": "advisory",
+   "priceBand": "R350 – R800 per m² and R3,000 – R6,000 per window are both published — they describe different things",
+   "slug": "window-price-explained"
+  },
+  {
+   "name": "Aluminium Windows",
+   "group": "windows",
+   "priceBand": "R3,000 – R6,000 per window installed for typical sizes, R7,000 – R15,000+ for large, custom or double glazed",
+   "slug": "aluminium-windows"
+  },
+  {
+   "name": "Window Replacement in Existing Openings",
+   "group": "windows",
+   "priceBand": "Quoted per opening, with removal and make-good shown as separate lines",
+   "slug": "window-replacement"
+  },
+  {
+   "name": "Sliding Aluminium Windows",
+   "group": "windows",
+   "priceBand": "Quoted per opening; unit prices from about R1,300 for a small 600 x 600 supply-only",
+   "slug": "sliding-windows"
+  },
+  {
+   "name": "Top Hung and Casement Windows",
+   "group": "windows",
+   "priceBand": "Quoted per opening, following the installed window bands",
+   "slug": "top-hung-and-casement-windows"
+  },
+  {
+   "name": "Sliding Aluminium Doors",
+   "group": "doors",
+   "priceBand": "Quoted per opening on width, panel count, glass and system series",
+   "slug": "sliding-doors"
+  },
+  {
+   "name": "Stacking and Folding Doors",
+   "group": "doors",
+   "priceBand": "Quoted per opening on width, panel count and system series",
+   "slug": "stacking-and-folding-doors"
+  },
+  {
+   "name": "Hinged and Pivot Doors",
+   "group": "doors",
+   "priceBand": "Quoted per door on size, system and hardware specification",
+   "slug": "hinged-and-pivot-doors"
+  },
+  {
+   "name": "Glass Replacement and Repairs",
+   "group": "glass",
+   "priceBand": "Quoted per pane on size, thickness and glass type",
+   "slug": "glass-replacement"
+  },
+  {
+   "name": "Safety Glass",
+   "group": "glass",
+   "priceBand": "Quoted per pane — safety glass costs more than annealed and is not optional in risk positions",
+   "slug": "safety-glass"
+  },
+  {
+   "name": "Double Glazing",
+   "group": "glass",
+   "priceBand": "Large, custom or double glazed units run R7,000 – R15,000+ per window on published bands",
+   "slug": "double-glazing"
+  },
+  {
+   "name": "Frameless Shower Doors",
+   "group": "glass",
+   "priceBand": "Quoted per enclosure on glass size, configuration and hardware",
+   "slug": "frameless-showers"
+  },
+  {
+   "name": "Glass Balustrades",
+   "group": "glass",
+   "priceBand": "Quoted per linear metre on glass specification and fixing method",
+   "slug": "glass-balustrades"
+  },
+  {
+   "name": "Mirrors and Glass Splashbacks",
+   "group": "glass",
+   "priceBand": "Quoted per piece on size, thickness, edging and fixing",
+   "slug": "mirrors-and-splashbacks"
+  },
+  {
+   "name": "Shopfronts and Commercial Glazing",
+   "group": "commercial",
+   "priceBand": "Quoted per project on span, system and hardware duty",
+   "slug": "shopfronts"
+  },
+  {
+   "name": "Glass Office Partitions",
+   "group": "commercial",
+   "priceBand": "Quoted per linear metre on system, glazing and door count",
+   "slug": "office-partitions"
+  },
+  {
+   "name": "Security Screens and Mesh",
+   "group": "security",
+   "priceBand": "Quoted per opening on size, mesh specification and frame",
+   "slug": "security-screens"
+  },
+  {
+   "name": "Patio Enclosures and Louvres",
+   "group": "other",
+   "priceBand": "Quoted per project on span, system and glazing or louvre choice",
+   "slug": "patio-enclosures"
+  },
+  {
+   "name": "Window Repairs and Hardware",
+   "group": "other",
+   "priceBand": "Priced per repair, a fraction of replacement in most cases",
+   "slug": "window-repairs-and-hardware"
+  },
+  {
+   "name": "Insurance and Hail Damage Glazing",
+   "group": "other",
+   "priceBand": "Make-safe priced per visit, replacement quoted per pane or opening",
+   "slug": "insurance-and-hail-glazing"
+  },
+  {
+   "name": "Skylights and Roof Glazing",
+   "group": "other",
+   "priceBand": "Quoted per unit on size, roof type and flashing detail",
+   "slug": "skylights"
+  },
+  {
+   "name": "Supply Only and How to Measure",
+   "group": "advisory",
+   "priceBand": "Supply-only quoted per unit; small units published from about R1,300",
+   "slug": "supply-only-and-measuring"
+  },
+  {
+   "name": "Aluminium Garage Doors",
+   "group": "doors",
+   "priceBand": "R14,000 – R42,000 per door installed",
+   "slug": "aluminium-garage-doors"
+  },
+  {
+   "name": "Curtain Walling and Aluminium Facades",
+   "group": "commercial",
+   "priceBand": "R3,200 – R8,500 per square metre installed",
+   "slug": "curtain-walling-and-facades"
+  },
+  {
+   "name": "Thermally Broken Aluminium Systems",
+   "group": "advisory",
+   "priceBand": "Typically 35–70% above a standard aluminium system",
+   "slug": "thermally-broken-systems"
+  },
+  {
+   "name": "Security Gates and Burglar Bars",
+   "group": "security",
+   "priceBand": "R1,800 – R6,500 per opening",
+   "slug": "security-gates-and-burglar-bars"
+  },
+  {
+   "name": "Aluminium Fencing, Gates and Balustrade Fencing",
+   "group": "security",
+   "priceBand": "R1,400 – R3,200 per metre; gates from R12,000",
+   "slug": "aluminium-fencing-and-gates"
+  },
+  {
+   "name": "Aluminium Carports and Pergolas",
+   "group": "other",
+   "priceBand": "R12,000 – R55,000 per structure",
+   "slug": "carports-and-pergolas"
+  },
+  {
+   "name": "Aluminium Louvre Shutters and Awnings",
+   "group": "other",
+   "priceBand": "R2,200 – R5,800 per square metre",
+   "slug": "louvre-shutters-and-awnings"
+  },
+  {
+   "name": "Aluminium Balustrades and Handrails",
+   "group": "other",
+   "priceBand": "R1,600 – R3,800 per metre installed",
+   "slug": "aluminium-balustrades-and-handrails"
+  }
+ ],
+ "sapoolpros.co.za": [
+  {
+   "name": "Weekly Pool Service",
+   "group": "maintenance",
+   "priceBand": "About R1,800 a month for a standard pool on weekly visits",
+   "slug": "weekly-pool-service"
+  },
+  {
+   "name": "Fortnightly Pool Service",
+   "group": "maintenance",
+   "priceBand": "About R900 – R1,000 a month on two visits",
+   "slug": "fortnightly-pool-service"
+  },
+  {
+   "name": "Green Pool Recovery",
+   "group": "recovery",
+   "priceBand": "R1,500 – R2,500 for a typical recovery",
+   "slug": "green-pool-recovery"
+  },
+  {
+   "name": "Once-Off Pool Clean",
+   "group": "recovery",
+   "priceBand": "Priced per visit, above the standard service rate because of the time it takes",
+   "slug": "once-off-pool-clean"
+  },
+  {
+   "name": "Pool Chemical Balancing",
+   "group": "maintenance",
+   "priceBand": "Included in every service plan, or priced as a single test-and-dose visit",
+   "slug": "pool-chemical-balancing"
+  },
+  {
+   "name": "Pool Pump Repair",
+   "group": "equipment",
+   "priceBand": "Diagnosis then an itemised repair quote — seals and impellers cost a fraction of a new pump",
+   "slug": "pool-pump-repair"
+  },
+  {
+   "name": "Pool Pump Replacement",
+   "group": "equipment",
+   "priceBand": "Pump plus installation, quoted as separate lines",
+   "slug": "pool-pump-replacement"
+  },
+  {
+   "name": "Sand Filter Media Change",
+   "group": "equipment",
+   "priceBand": "Media plus labour, quoted per filter size",
+   "slug": "sand-filter-media-change"
+  },
+  {
+   "name": "Pool Leak Detection",
+   "group": "repairs",
+   "priceBand": "Priced as a detection visit, with the repair quoted separately once located",
+   "slug": "pool-leak-detection"
+  },
+  {
+   "name": "Pool Crack and Shell Repair",
+   "group": "repairs",
+   "priceBand": "Quoted after inspection — a hairline patch and a structural crack are different jobs",
+   "slug": "pool-crack-repair"
+  },
+  {
+   "name": "Marbelite Resurfacing",
+   "group": "renovation",
+   "priceBand": "Quoted per square metre of pool surface after measurement",
+   "slug": "marbelite-resurfacing"
+  },
+  {
+   "name": "Fibreglass Pool Lining",
+   "group": "renovation",
+   "priceBand": "Quoted per square metre after measurement, alongside a marbelite comparison",
+   "slug": "fibreglass-pool-lining"
+  },
+  {
+   "name": "Pool Tiling and Coping",
+   "group": "renovation",
+   "priceBand": "Quoted per linear metre of coping and per metre of waterline tiling",
+   "slug": "pool-tiling-and-coping"
+  },
+  {
+   "name": "Salt Chlorinator Conversion",
+   "group": "equipment",
+   "priceBand": "Chlorinator plus installation and initial salt, quoted as separate lines",
+   "slug": "salt-chlorinator-conversion"
+  },
+  {
+   "name": "Salt Chlorinator Repair",
+   "group": "equipment",
+   "priceBand": "Diagnosis, then cell or unit quoted separately",
+   "slug": "salt-chlorinator-repair"
+  },
+  {
+   "name": "Pool Heat Pump Installation",
+   "group": "heating",
+   "priceBand": "Unit plus installation, quoted separately, with running cost shown per month",
+   "slug": "pool-heat-pump-installation"
+  },
+  {
+   "name": "Solar Pool Heating",
+   "group": "heating",
+   "priceBand": "Quoted on panel area and roof access after a site assessment",
+   "slug": "solar-pool-heating"
+  },
+  {
+   "name": "Pool Covers",
+   "group": "safety",
+   "priceBand": "Quoted on measured pool size and cover type",
+   "slug": "pool-covers"
+  },
+  {
+   "name": "Pool Safety Nets and Barriers",
+   "group": "safety",
+   "priceBand": "Quoted on measured pool size and barrier type",
+   "slug": "pool-safety-barriers"
+  },
+  {
+   "name": "Pool Light Replacement",
+   "group": "repairs",
+   "priceBand": "Priced per light, with LED conversion quoted alongside like-for-like",
+   "slug": "pool-light-replacement"
+  },
+  {
+   "name": "Pool Plumbing and Pipework",
+   "group": "repairs",
+   "priceBand": "Quoted per repair after the fault is located",
+   "slug": "pool-plumbing-repairs"
+  },
+  {
+   "name": "Automatic Pool Cleaner Repair",
+   "group": "equipment",
+   "priceBand": "Service and parts quoted per cleaner, after testing the flow it is getting",
+   "slug": "automatic-pool-cleaner-repair"
+  },
+  {
+   "name": "Pool Automation and Timers",
+   "group": "equipment",
+   "priceBand": "Controller plus setup, quoted per installation",
+   "slug": "pool-automation-and-timers"
+  },
+  {
+   "name": "Full Pool Renovation",
+   "group": "renovation",
+   "priceBand": "Quoted per project after a full survey",
+   "slug": "pool-renovation"
+  },
+  {
+   "name": "Commercial Pool Maintenance",
+   "group": "commercial",
+   "priceBand": "Contract priced per site after survey, with testing frequency stated",
+   "slug": "commercial-pool-maintenance"
+  },
+  {
+   "name": "Body Corporate and Estate Pool Contracts",
+   "group": "commercial",
+   "priceBand": "Contract priced per scheme after survey, with the scope written for trustees",
+   "slug": "body-corporate-pool-contracts"
+  },
+  {
+   "name": "Seasonal Pool Opening and Closing",
+   "group": "maintenance",
+   "priceBand": "Priced per changeover visit, with any chemical correction quoted on top",
+   "slug": "seasonal-pool-opening"
+  },
+  {
+   "name": "Pool Water Analysis Report",
+   "group": "maintenance",
+   "priceBand": "Priced as a single visit with a written report",
+   "slug": "pool-water-analysis"
+  },
+  {
+   "name": "New Pool Construction",
+   "group": "renovation",
+   "priceBand": "Indicatively R80,000 – R150,000 for an 8×4 m fibreglass pool installed, and R150,000 – R350,000 for the same size in concrete (published market ranges, November 2026)",
+   "slug": "new-pool-construction"
+  },
+  {
+   "name": "Solar Pool Pumps",
+   "group": "equipment",
+   "priceBand": "DC solar pool pumps list at about R9,000 – R18,000 for the pump alone (SA retail listings, November 2026); panels, controller and installation are quoted as separate lines",
+   "slug": "solar-pool-pump"
+  }
+ ],
+ "webdesignexpertssa.co.za": []
+}
